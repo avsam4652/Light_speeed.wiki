@@ -1,6 +1,6 @@
 # Table of Contents
 1. [First Time on Github](#First-Time-on-Github)
-2. [How to create a github account?](#my-topic-subtitle)
+2. [How to create a github account?](#My-subtitle)
 
 
 # First Time on Github
